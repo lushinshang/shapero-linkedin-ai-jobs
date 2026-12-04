@@ -45,7 +45,7 @@ Dan Shapero 2008 年 5 月加入 LinkedIn，本人說自己是大約第 300 號�
 
 ## 一、市場凍住了：人不太離職，能投的缺就少
 
-主持人開場丟出一個數字：招聘比 2020 年 2 月少了 27%（[00:45](https://www.youtube.com/watch?v=iIHrpyXol0s&t=45s)），這對應的是美國 4 月資料（見第八節）。Shapero 沒有順著數字談，改用「凍結」形容現在的市場。在這位受訪者看來，全球就業人數沒有太大變化，失業率也還算穩定，問題在人不像以前那樣離職（[00:59](https://www.youtube.com/watch?v=iIHrpyXol0s&t=59s)）。
+主持人開場丟出一個數字：招聘比 2020 年 2 月少了 27%（[00:45](https://www.youtube.com/watch?v=iIHrpyXol0s&t=45s)），這對應的是美國 4 月資料（見第八節）。Shapero 沒有順著數字談，改用「凍結」形容現在的市場。在 Shapero 看來，全球就業人數沒有太大變化，失業率也還算穩定，問題在人不像以前那樣離職（[00:59](https://www.youtube.com/watch?v=iIHrpyXol0s&t=59s)）。
 
 Shapero 說，傳統上三分之二的招聘是用來回補離職者留下的缺（[01:15](https://www.youtube.com/watch?v=iIHrpyXol0s&t=75s)）。所以**當大家待在原位，外面能投的缺就少了**，找工作的人會覺得非常卡（[01:24](https://www.youtube.com/watch?v=iIHrpyXol0s&t=84s)）。應徵件數在增加、職缺在減少（[01:50](https://www.youtube.com/watch?v=iIHrpyXol0s&t=110s)），想擠進第一份工作的社會新鮮人，現在確實相當挫折（[01:35](https://www.youtube.com/watch?v=iIHrpyXol0s&t=95s)）。
 
@@ -130,7 +130,7 @@ Shapero 說，LinkedIn 辨識出大約 200 萬個因 AI 趨勢而創造的工作
 ![插畫：一個人坐在小工作桌前面對客戶，身後的櫃子裡有幾隻小型機械手臂在整理帳本與表單。](images/fig-solo.webp)
 *插圖（AI 生成）。*
 
-想創業要先具備什麼？Shapero 認為好創辦人要掌握兩件事：**對問題有獨到看法，也知道怎麼用技術解決**。Shapero 傾向相信，最懂問題的人往往最有資格解它（[04:23](https://www.youtube.com/watch?v=iIHrpyXol0s&t=263s)）。
+想創業要先具備什麼？Shapero 認為好創辦人要掌握兩件事：**對問題有獨到看法，也知道怎麼用技術解決**。這位受訪者也傾向相信，最懂問題的人往往最有資格解它（[04:23](https://www.youtube.com/watch?v=iIHrpyXol0s&t=263s)）。
 
 ## 七、2027 年，以及加倍學數學
 
