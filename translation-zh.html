@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>LinkedIn CEO Dan Shapero 訪談（非官方繁中譯文）</title>
+<meta name="description" content="Silicon Valley Girl × Dan Shapero 訪談全文繁中譯本；非官方翻譯。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="LinkedIn CEO Dan Shapero 訪談（非官方繁中譯文）">
+<meta property="og:description" content="Silicon Valley Girl × Dan Shapero 訪談全文繁中譯本；非官方翻譯。">
+<meta property="og:image" content="https://lushinshang.github.io/shapero-linkedin-ai-jobs/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LinkedIn CEO Dan Shapero 訪談（非官方繁中譯文）">
+<meta name="twitter:description" content="Silicon Valley Girl × Dan Shapero 訪談全文繁中譯本；非官方翻譯。">
+<meta name="twitter:image" content="https://lushinshang.github.io/shapero-linkedin-ai-jobs/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/shapero-linkedin-ai-jobs/translation-zh.html">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="章節 1：開場：就業市場為何凍結（00:00）">1·00:00</a></li><li><a href="#sec-2" title="章節 2：創辦人熱潮與成功特質（02:55）">2·02:55</a></li><li><a href="#sec-3" title="章節 3：技能快速改變，如何學 AI（05:13）">3·05:13</a></li><li><a href="#sec-4" title="章節 4：只符合資格已經不夠（07:12）">4·07:12</a></li><li><a href="#sec-5" title="章節 5：零人脈也能脫穎而出（09:21）">5·09:21</a></li><li><a href="#sec-6" title="章節 6：用作品和技能證明實力（11:37）">6·11:37</a></li><li><a href="#sec-7" title="章節 7：「你怎麼用 AI」的最佳回答（17:38）">7·17:38</a></li><li><a href="#sec-8" title="章節 8：LinkedIn 發文能賺錢嗎（19:35）">8·19:35</a></li><li><a href="#sec-9" title="章節 9：現在什麼內容表現好（23:31）">9·23:31</a></li><li><a href="#sec-10" title="章節 10：AI 帶來 200 萬個新工作（26:52）">10·26:52</a></li><li><a href="#sec-11" title="章節 11：小型企業的經營策略（28:05）">11·28:05</a></li><li><a href="#sec-12" title="章節 12：AI 一人公司與利基創作者（29:09）">12·29:09</a></li><li><a href="#sec-13" title="章節 13：2027 年的工作樣貌（33:48）">13·33:48</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">全文譯本（非官方）</p>
+<h1>LinkedIn CEO Dan Shapero 訪談（非官方繁中譯文）</h1>
+<p class="byline">原節目：Silicon Valley Girl，2026-12-01　譯本整理：2026-12-05</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>非官方翻譯，由 AI 模型翻譯與審校，未經人工校稿；英文來源為機器字幕。原節目版權屬 Silicon Valley Girl，若有出入以原片為準。</p><p>本頁字幕由 AI 模型處理：翻譯 agy Gemini 4 Hydrogen (Medium)、逐章修詞 Claude Sonnet 5.5、聽音校對 agy Gemini 4 Hydrogen，修詞過程另有 Claude Opus 5.5 提供建議；未經人工逐句校稿，仍可能有誤。</p><p>影片中的業配、節目電子報與訂閱宣傳，字幕照譯並以［］標示起訖；導讀本文未收。</p></aside>
+<p>原影片：<a href="https://www.youtube.com/watch?v=iIHrpyXol0s" target="_blank" rel="noopener noreferrer">Silicon Valley Girl，2026-12-01</a></p>
+<p>本機其他頁面：<a href="index.html">深度導讀</a>　<a href="player.html">雙語字幕播放器</a></p>
+<hr>
+<h2 id="sec-1">章節 1：開場：就業市場為何凍結（00:00）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=0s" target="_blank" rel="noopener noreferrer">00:00</a> ［片頭預告剪輯］應徵件數在增加，職缺卻在減少。（音樂）我覺得「符合資格」這個詞該被淘汰了。你必須成為這份工作的最佳人選。這位是 Daniel Shapero，會員超過 14 億的 LinkedIn 執行長，在公司待了 18 年，（音樂）歷練過業務、產品、營運。現在坐上最高位置。如果說有誰看得到工作未來的走向，那一定是這位來賓。他們把職缺說明丟進 AI 裡，然後說：讓我看起來很棒，讓我脫穎而出。大家用的大多是同一批 AI 工具，所以很多應徵者看起來都一個樣。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=30s" target="_blank" rel="noopener noreferrer">00:30</a> 而當你在 LinkedIn 面試職位時，針對「如何使用 AI」這個問題，什麼才是好答案？我覺得最好的回答，往往是有人這麼說……［預告結束］ 你是 LinkedIn 的執行長，這代表你看得到就業市場正在發生什麼事，而最近的情況真的很瘋狂。和 2020 年 2 月相比，招聘下降了 27%，而且大家都在討論 AI，討論哪些工作會被取代、哪些工作會被新增。所以現在到底發生了什麼事？我覺得整體來說，就業市場相當凍結。我覺得「凍結」是最貼切的詞，因為某種程度上，全球的就業人數並沒有太大變化。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=66s" target="_blank" rel="noopener noreferrer">01:06</a> 所以如果你看失業率，還算穩定，挑戰在於人們不像平常那樣離職了。你知道，以前人們在一家公司待一段時間後，會決定去別的地方看看機會，而傳統上三分之二的招聘，其實都是用來回補離職者的缺。所以當大家不流動時，就不會有那麼多職缺釋出，因此如果你正在找工作，就會覺得非常卡關。所以我覺得「凍結」是最貼切的詞。而如果你是想入行的社會新鮮人，因為能切入的職缺變少了，現在確實會感到相當挫折。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=102s" target="_blank" rel="noopener noreferrer">01:42</a> 真有意思。而且我想應徵件數也增加了 30%，對吧？所以大家其實都在找新機會。他們只是找不到而已。現在是這樣的情況嗎？嗯，對，實際情況就是應徵件數在增加，而職缺在減少。所以如果你現在在外面找工作，要脫穎而出會非常具有挑戰性。因此在我跟許多求職者的對話中，他們常問的一件事就是：我要怎麼脫穎而出？我要怎麼切入這個領域？特別是如果你是社會新鮮人，想證明自己就算可能沒有別人那種比較傳統的工作經驗，一樣能做出產出。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=133s" target="_blank" rel="noopener noreferrer">02:13</a> 所以在這樣的環境下，我們從資料中看到的是，你的人脈關係往往才是幫你脫穎而出的關鍵。而且我傾向認為，我們已經過了「光靠投履歷就能找到工作」的階段了。這就像把信寄給所有創投想募資，然後以為這樣就能打進圈子一樣。喔對，我做過。對啊，而且沒用。所以你寄出了那些信，但接著你會想：那我們有誰是共同認識的人？還有我要怎麼去參加你辦的活動、也許藉此認識你，然後把這段互動變成一次喝咖啡聊天的機會？</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=166s" target="_blank" rel="noopener noreferrer">02:46</a> 所以我覺得如果你現在正在求職，而且想拿到一份好工作，投遞應徵固然是過程中重要的一步，但那大概並不是你真正被看見的方式。</p>
+<h2 id="sec-2">章節 2：創辦人熱潮與成功特質（02:55）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=175s" target="_blank" rel="noopener noreferrer">02:55</a> 我還看到另一個很酷的趨勢。全球在個人檔案加上「創辦人」頭銜的會員數跳升了 60%。對，我覺得目前年增率有到 60% 或 70%。而且如果你……確實如此。我覺得這非常令人振奮。如果你從世代來看，很明顯 Z 世代比之前的千禧世代更認同「創辦點什麼」這件事。而身為一個在大學時期就創辦過公司的人，我很喜歡看到更多人投入這種體驗，不管創辦人這條路最後會不會成為他們的職涯，我覺得這都是一個很棒的學習機會。嘗試自己做點事情的過程中，你會學到非常多。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=207s" target="_blank" rel="noopener noreferrer">03:27</a> 而且有越來越多人在創辦新公司，這對促進經濟成長來說是一條很棒的路。我覺得我們現在看到的是，因為 AI 可以處理掉創業工作中許多最無趣的部分，例如怎麼設定銀行對帳單，還有怎麼記帳、怎麼處理人資事務（像是第一次管理員工），以及你需要繳納的各種稅務。如果這些都能交由 AI 幫你處理，那你就能把更多時間花在你熱愛的部分，也就是打造產品或跟客戶建立連結。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=240s" target="_blank" rel="noopener noreferrer">04:00</a> 所以我對 AI 將會如何改變這個充滿越來越多新創的世界，感到非常興奮。我很好奇，在那些把「創辦人」寫進履歷或 LinkedIn 個人檔案的人當中，你對最成功的那群人有什麼觀察嗎？他們有什麼共通特質嗎？比如說，對於那些正在這條路上、心想「我真的很想成為創辦人，但在開始之前我必須先做什麼？」的人來說呢？我覺得你可以先思考什麼樣的要素會造就一家成功的新創；對我來說，一家成功的新創通常對「如何打造能解決大問題的東西」擁有獨特的觀點。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=273s" target="_blank" rel="noopener noreferrer">04:33</a> 也就是說，你如何去感受這個世界，進而發現：「喔對，有這個問題存在，也許我自己在生活中遇過，也許我看到其他人也有這個困擾。」「我覺得有這個問題的人比世界目前意識到的還要多，如果我針對這個問題打造出解決方案，也許我就能圍繞它建立起一門生意。」然後換個角度來看，我是否真的具備打造出那個產品來解決問題的能力？我對於可能拿來解決這個問題的技術，是否擁有獨特的見解？所以我覺得最優秀的創辦人，都具備這種對市場的敏銳度以及對問題的洞察力。我一向傾向相信，最理解問題的人，往往最有資格去解決它。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=308s" target="_blank" rel="noopener noreferrer">05:08</a> 同樣地，他們是否也夠理解這項技術，知道該如何把它應用到那個問題領域中？</p>
+<h2 id="sec-3">章節 3：技能快速改變，如何學 AI（05:13）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=313s" target="_blank" rel="noopener noreferrer">05:13</a> 而且還有個有趣的統計，工作所需的技能每年大約有 12% 在改變。所以這代表五年後，我的工作就會變得完全認不出來了。一般人該怎麼應對這樣的變化？你有什麼建議嗎？像是在行銷這樣的領域，理解你的受眾是一門真正的手藝（專業本事）。掌握流行文化、懂得如何透過品牌訊息傳達出來，是一門真正的手藝。了解文字的細微差別，以及它們如何改變人們接收訊息的方式，也是一門真正的手藝。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=344s" target="_blank" rel="noopener noreferrer">05:44</a> 這些在行銷裡都不會改變，但問題在於：你該如何運用科技把它發揮到極致？沒錯。而且我認為我們發現，擁有那份手藝的行銷人，如果也能學會 AI，就能讓手上的技能發揮大得多的價值。而且不只是行銷，財務、營運、法律、業務都是如此，寫程式肯定也是。所以，我覺得你會看到很多工作……擁有手藝的人，只要能學會新科技，就能讓自己的手藝發揮出前所未有的價值。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=376s" target="_blank" rel="noopener noreferrer">06:16</a> 學習 AI 最好的方式是什麼？喔，我覺得每當有新產品出現時，最簡單的方法就是你必須親自去用那個產品。你必須跟正在使用那個產品的朋友聊聊。「示範給我看你怎麼用它。」我有好幾個朋友總是會向我展示新功能，然後我就會試試他們的做法。有些對我有用，有些則不適合我。但除非你親手去操作，否則真的很難知道它到底能做到什麼程度。你知道，我每天至少會花一個小時在 LinkedIn 上面試用新功能。我能在功能正式全面上線前就先看到它們。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=408s" target="_blank" rel="noopener noreferrer">06:48</a> 所以我們有一個機制，只要你看到喜歡或不喜歡的功能，隨時搖一搖手機就能送出回饋。所以我覺得你必須親自泡在產品裡。所以如果你的專業領域裡有業界頂尖人士正在用的新工具，趕快去上手吧。去學會怎麼使用它們。而且我認為你會發現，它能讓這份工作……它能讓你更有效率。它也能讓這份工作變得更有趣。（哼笑）</p>
+<h2 id="sec-4">章節 4：只符合資格已經不夠（07:12）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=432s" target="_blank" rel="noopener noreferrer">07:12</a> 那麼，如果你面對的是一個明明很符合該職位資格、卻一直找不到工作的人，從他可能犯了什麼錯的角度來看，你會指出什麼？對，我覺得「符合資格」這個詞該被淘汰了。現在很多領域都存在供需失衡的狀況。所以，光只是「符合資格」已經不夠了。你必須成為這份工作的最佳人選。因為有很多其他人都想要這份工作，但那個職缺最後只會錄取一個人。所以，我覺得你可以先把職缺說明當成一個起點。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=464s" target="_blank" rel="noopener noreferrer">07:44</a> 現在的問題是：我要怎麼成為這份職缺說明的不二人選？而這需要一點對市場另一端負責招聘的人的同理心。他們看著你的資料，試著判斷你到底有多厲害。他們很擔心做錯決定。像是把一個不適任的人迎進團隊後，事情可能會變得很棘手。而且你可能要花很久的時間才會發現這件事。所以你可以這樣思考：我要怎麼向他們展現我真正的實力？展現我很好共事，並且能降低他們的疑慮或風險感——讓他們確定我本人真的跟他們想像中一樣優秀。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=500s" target="_blank" rel="noopener noreferrer">08:20</a> 而 AI 讓這種情況更嚴重，因為有這麼多應徵者都只想拿到工作，但他們做的事是把職缺說明丟進 AI 裡，然後說：讓我看起來很棒，讓我脫穎而出。你猜怎麼著？你猜怎麼著？大家用的大多是同一批 AI 工具，所以很多應徵者看起來都一個樣。對招募人員來說，他們根本不知道該拿這堆東西怎麼辦。所以，我覺得那些工具你都還是該用。你應該試著針對那份工作做好定位，但同時要認清光投履歷是不夠的，最有可能讓你脫穎而出的方式是，</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=535s" target="_blank" rel="noopener noreferrer">08:55</a> 去找到可能熟悉這家公司的人，他們要嘛能讓你了解公司真正想找什麼樣的人（那是職缺說明上沒寫的），幾乎可以說是這份工作背後的那份工作；要嘛能幫你在招聘團隊面前美言幾句。所以我覺得，一邊盡力把應徵做到最好，一邊結識可能幫你更接近這份工作的人，兩者並行，我覺得這是更好的策略。</p>
+<h2 id="sec-5">章節 5：零人脈也能脫穎而出（09:21）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=561s" target="_blank" rel="noopener noreferrer">09:21</a> 很有意思。你覺得發表內容是否有助於緩解這個問題？因為我在想，像我這樣的人，也許剛來到這裡，或剛從大學畢業的人，他們想應徵這家公司，但在那家公司完全沒有任何人脈。當大家都在用 AI 雕琢履歷時，他們還能做什麼來幫助自己脫穎而出？完全沒錯。這是一個很好的問題。我覺得第一點是，你的人脈網其實比你以為的還要大。因為運用人脈的方法是，你去跟某個人見面，然後每次見面後，就請對方再介紹三個人給你認識。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=595s" target="_blank" rel="noopener noreferrer">09:55</a> 你會驚訝地發現，人們通常都很樂意幫助正在找工作的人。我是說，他們自己也經歷過那樣的處境。他們知道那種充滿壓力又艱難的感覺。而且他們也很樂意替人打開大門。所以我認識有人把原本認識的人脈，一路拓展成 50 場對話，規模遠超過他們當初的想像。所以，我覺得你的人脈往往比你以為的還要大。我覺得第二點是，如果有人的職務跟你想應徵的角色很接近，而且他們正在分享內容，那就去他們的貼文底下留言。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=628s" target="_blank" rel="noopener noreferrer">10:28</a> 也許傳個私訊給他們，說：我很喜歡你分享的內容，我對這個職位很感興趣，我們可以聊聊嗎？把他們的貼文延伸成你自己的貼文，並在裡面標記他們，說：根據這位人士的觀點，這是我的一些想法。所以，我確實認為分享內容不僅能讓你了解雇主在乎什麼，也是建立個人品牌並開啟新機會的一種方式。不過我確實看到一個趨勢——我們也可以多聊聊初階招聘——就是有些領域</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=663s" target="_blank" rel="noopener noreferrer">11:03</a> 提供的職缺數量，就是少於想要這些職缺的人數。比如「我想在灣區的科技公司做軟體工程」這種想法。大家往往對自己想追求的目標設想得非常具體。其中有些人如果願意考慮金融服務公司或餐旅業組織（這些地方同樣必須打造很棒的技術），可能會對他們更有利。我覺得大家有必要拓寬自己對於「什麼才算是好工作」的認知，</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=693s" target="_blank" rel="noopener noreferrer">11:33</a> 因為在某些市場裡，機會就是比追求這些機會的人少。</p>
+<h2 id="sec-6">章節 6：用作品和技能證明實力（11:37）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=697s" target="_blank" rel="noopener noreferrer">11:37</a> 回到 AI 強化履歷的話題。如果我真的很擅長某件事，也很想向世界證明我很擅長，但 同時其他人也都在用 AI 表現自己很……那你要怎麼真正證明自己擅長某件事？嗯，這是雇主們正在談論的一件大事，特別是當他們擔心面試並不真實的時候。像是有好多情況是公司退回紙筆測驗（笑聲），就為了確認：真的是你本人考的嗎？我們打造了一項叫做 Connected Apps 的產品，概念是你可以把 LinkedIn 個人檔案連結到像 Replit 或 Lovable 這類工具，然後它們會驗證你是使用者。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=736s" target="_blank" rel="noopener noreferrer">12:16</a> 它們可能會把你標示為頂尖使用者。它們也可能會摘要你在它們軟體裡做過的事。如果那些專案是個人的，而且不屬於你的雇主，你可能可以將個人檔案連結到你在這些工具中打造的作品。但我們真的很相信「展示作品來獲得工作」這個概念，而且我也很期待這樣的未來：人們能因為自己真正打造出來的東西而獲得肯定，而且我很希望這能成為求職過程中越來越重要的一部分。這個概念真的非常有趣。現在我在想，我們正走向像是不管用什麼，Claude、ChatGPT……</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=771s" target="_blank" rel="noopener noreferrer">12:51</a> 那也是 Connected Apps 的一部分嗎？你只要連結就好—— 目標是隨著時間推移，納入各種不同的技術。我們剛起步，這還是一個早期產品，我想我們目前已經串接了幾十款工具，但核心理念是，任何你用來提升生產力的工具，你都能因為自己有多擅長使用它而獲得肯定，而這最終應該會轉化為機會。［業配開始］Dan 剛才談到每份工作的技能變化有多快。電子郵件行銷就是一個很好的例子。一年前，你會打開儀表板，一步一步建立行銷活動。然後下載報表來看看效果如何。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=801s" target="_blank" rel="noopener noreferrer">13:21</a> 那麼現在這一切會是什麼樣子呢？這段影片由 Omnisend 贊助。你現在可以把你的 Omnisend 帳號連結到 Claude 或 ChatGPT。接著你就可以像問團隊成員一樣，詢問關於行銷活動的問題，例如「哪五封電子郵件帶來最多營收？」或是「檢查我的帳號，告訴我最應該先修正的三件事」。Omnisend 建議從快速商店概況開始。你詢問帳號目前的表現如何。不到 30 秒，你就能得到一份簡短明瞭的摘要。接著還有每月摘要。它會顯示哪些做法有效、哪些沒效，以及下個月該把重點放在哪裡。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=832s" target="_blank" rel="noopener noreferrer">13:52</a> 你可以直接把它傳給你的團隊。我的第一個問題會是：AI 實際上能在我的帳號裡做什麼？連結時，你可以選擇它能看到什麼以及能修改什麼。你可以將它設為唯讀，這樣它就只會查看你的資料，無法變更任何東西。超過 150,000 個品牌使用 Omnisend，而且它在 Shopify 上獲得 5 顆星中 4.8 顆星的評價。設定大約只需要 2 分鐘。如果你已經在使用 Omnisend 連接器，記得要更新它。如果你目前使用的是其他電子郵件行銷平台，Omnisend 的團隊可以幫你處理資料搬遷。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=862s" target="_blank" rel="noopener noreferrer">14:22</a> 5 天內，你支付的費用最多可能減少 35%。使用我的優惠碼 SV Girl 30，就能享有 Omnisend 前 3 個月 7 折優惠。連結就在資訊欄中。好的，回到 Dan。［業配結束］ 在 LinkedIn 上私訊雇主有什麼好方法嗎？私訊他們嗎？對。嗯，我的意思是，我會建議主動聯繫並尋找共通點。像是「我們有共同認識的人」、「我在你的個人檔案上看到某件事，讓我很有共鳴」、「你發了一篇關於某件事的貼文，而我對此有個觀點」。願意幫忙的人，往往比大家想像的還要多。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=897s" target="_blank" rel="noopener noreferrer">14:57</a> 所以，如果你能找到接近你感興趣的那份工作的人，他們並不一定會出現在職缺上，對吧？但你可以自己做點調查，推敲出誰可能處於會參與招聘流程的職位上。然後一定要主動聯繫。那在 LinkedIn 履歷上新增技能呢？我看到好像只有 1% 的人新增了 AI 技能，但同時這些技能又非常重要。Connected Apps 是很棒的方式。我知道你們正在陸續推出，但還有其他方法可以證明自己精通 AI 嗎？對，Connected Apps 是個好方法。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=929s" target="_blank" rel="noopener noreferrer">15:29</a> 我認為「技能」是另一個方法。你可以在 LinkedIn 個人檔案上新增技能，當招募人員在 LinkedIn 上搜尋時，他們經常會用技能作為搜尋條件。這樣你就會更常出現在招募人員的搜尋結果中。而且，我不會只用像 vibe coding 這類大類別的詞彙。我會寫出你會用的具體工具，因為很多時候雇主非常在意你是否熟悉特定的程式語言或特定的工具組，也就是他們團隊標準化採用的工具。所以填寫技能會非常有幫助。我還會開啟 Open to Work，這是一種向招募人員傳達你正在求職的訊號。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=962s" target="_blank" rel="noopener noreferrer">16:02</a> 對招募方來說，這其實是最棒的功能之一，因為他們希望優先聯繫可能有興趣的人，讓聯繫更有效率。所以我認為 Open to Work 也是一個很棒的起點。這是一個來自我觀眾的問題，他們正在找工作，特別是剛起步的新手。目前有很多資深職缺開出來，但就像我們剛才談到的，初階市場正因為 AI 而萎縮。該怎麼轉換……該怎麼度過這個轉變期？沒有當過初階人員，要怎麼變成資深人員？是啊。嗯，資料顯示初階職缺的減少速度並沒有比資深職缺快。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=997s" target="_blank" rel="noopener noreferrer">16:37</a> 只是如果你剛畢業，而且你所有的朋友都在努力擠進職場，整體而言職缺本來就比較少。所以初階求職者對這點的感受會更深。但其實你在各個職級都能看到招聘放緩的情況。所以我覺得這點滿重要的，需要釐清一下。我很喜歡看到大家在找到工作之前、或試著轉職時培養技能的一種方式，就是做個人專案（side project）。它其實也可以就是在正事之外創一門生意，當作副業。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1027s" target="_blank" rel="noopener noreferrer">17:07</a> 也可以單純是公開打造（building in public），這是我們在 LinkedIn 上看到一個很棒的新趨勢，例如有個想進入機器人領域的人，額外花時間用 3D 列印打造自己的實力，還拍成影片分享，教其他人怎麼做類似的東西。然後有雇主看到這個人的作品，意識到：「哇，這個人如果在我的團隊裡一定很棒。」所以你越能展示工作成果並發文分享，我認為你就越有可能被更資深的職位相中。那在 LinkedIn 面試職位時，被問到「如何使用 AI」，什麼樣的回答算好回答？</p>
+<h2 id="sec-7">章節 7：「你怎麼用 AI」的最佳回答（17:38）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1060s" target="_blank" rel="noopener noreferrer">17:40</a> 我認為最好的回答，是那個人意識到自己有某件擅長的事，而有了 AI，他可以把這件事做到 10 倍好。你知道，有些人在客戶面前表現非常出色，他們會說：「我基本上已經摸索出怎麼讓我和客戶開會的次數增加到 10 倍，這才是我真正的本領，而我可以把主動聯繫開發的工作外包給 AI，這對我很有效。」或者，我們從自家招募產品中學到的一件事（因為協助企業招聘是我們很大一塊業務），就是招募人員有一半的工作是行政事務。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1095s" target="_blank" rel="noopener noreferrer">18:15</a> 我得寫職缺說明、得篩選應徵者、得安排面試時間。他們真正想做的，是花時間和候選人相處、了解他們，並最終說服他們加入。所以我認為，最好的回答是他們知道工作中哪一部分是自己的手藝，並且能自在地在其他部分擁抱 AI，藉此放大自己的手藝。嗯哼，我很喜歡這個說法。對，這就是了解自己的超能力，並知道 AI 如何能成為你的隊友。我認為最好的回答往往是有人說：「我一開始是這樣用，後來改成那樣用，</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1128s" target="_blank" rel="noopener noreferrer">18:48</a> 而且隨著技術進步，我不斷調整自己使用 AI 的方式」，因為你知道，它只會一直、一直進步。所以我們要如何招聘人才，又要如何打造極具彈性且隨時都能自在面對變化的團隊？對，關鍵就是彈性，而且我現在在想，如果你正在換工作 還有換工作或轉換跑道，現在其實是件好事，不像以前我們看的是「我不知道，我這份工作做了 10 年」，而是「你能適應嗎？」對，我認為，如果你對改變感到不自在，未來的路會很辛苦。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1161s" target="_blank" rel="noopener noreferrer">19:21</a> 我認為如果你能自在面對 AI，也能自在面對改變，這可能會是一個 比原本機會多得多的未來，不過我認為這是需要去適應的事。很明顯地，發布內容可以成為一條賺錢的途徑。</p>
+<h2 id="sec-8">章節 8：LinkedIn 發文能賺錢嗎（19:35）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1175s" target="_blank" rel="noopener noreferrer">19:35</a> 而人們在 LinkedIn 上有很多種做法。舉例來說，矽谷有不少人有一份正職工作，他們 在知名大廠或新創科技公司任職，想分享自己的手藝或分享所學，有些人累積了相當的追蹤者，接著品牌就找他們合作，為新產品上市打廣告，所以你會看到有些人明明有很棒的本業，同時又有內容創作這個副業。這是第一種。另一種很明顯的情況是，大多數成功的創辦人都在利用內容來替自己的新創公司打響知名度。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1211s" target="_blank" rel="noopener noreferrer">20:11</a> 所以我認為這兩個都是內容創造機會的絕佳例子。我聽過你的一集 Podcast，你談到從 LinkedIn 起步，像是從內容開始、談自己的觀點。這年頭公開談自己的觀點［笑聲］是滿可怕的。這方面你會有什麼建議嗎？但我確實覺得，要跨過把想法公諸於世這道門檻，是有點讓人緊張沒錯吧？而我覺得這完全可以理解。我給大家的建議是從小處著手，而最容易開始的地方就是留言區。可以先提出一個以別人分享的內容為基礎的觀點。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1245s" target="_blank" rel="noopener noreferrer">20:45</a> 也許你不認同對方，想表達「我不確定我也這麼看」，或者你有親身經驗可以補充別人的洞見。我認為如果你能在留言區分享看法時建立一些信心，就能把那些留言轉化為：「等等，我剛剛那個想法很不錯。我來把它寫成一篇貼文。」然後你就可以從那裡繼續累積。不過在 LinkedIn 上奏效的內容有個有趣的特質，就是它必須要有洞見，要有值得分享的東西，讓人看完可能有所收穫，進而改變觀點或拓展理解。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1279s" target="_blank" rel="noopener noreferrer">21:19</a> 再來我認為它也需要個人特色，嗯哼。因為只有洞見卻沒有個人特色，就沒辦法那麼讓人印象深刻。而只有個人特色卻沒有洞見，當下看得還算開心，但看完其實並沒有拓展你的世界觀。所以我認為 LinkedIn 非常適合這種結合洞見與個人特色的內容空間。［節目電子報宣傳開始］如果你一直聽到 AI Agent，卻好奇實際上要怎麼架設，我整理了一份指南，帶你在大約 20 分鐘內完成第一個 Agent。它幫你挑選要自動化的項目，並讓它運作起來，完全不需要寫程式。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1311s" target="_blank" rel="noopener noreferrer">21:51</a> 你可以透過訂閱我的免費電子報取得這份指南。連結在下方。［宣傳結束］ 那麼，該怎麼克服第一次發文的尷尬感，而且第一篇 LinkedIn 貼文該寫什麼才好？我認為對我來說，最好的貼文是我在會議中說過的話，或在工作文件中寫下的內容，而且是我想通了某件事的時候。也許那是我給同事的建議。所以想想這週工作中發生的事，讓你覺得自己有了某個想法，然後把它轉化成別人能受益的東西。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1342s" target="_blank" rel="noopener noreferrer">22:22</a> 重點絕對在於大方分享你的洞見與想法，更甚於……你知道，我不太喜歡的貼文是那種在炫耀的。嗯哼。我理解，如果你對自己達成的事感到興奮，會想和全世界分享，LinkedIn 很適合做這件事，但重點其實是你學到的東西、你獲得的洞見，能帶給社群。對，重點就是你為社群提供的價值。現在 LinkedIn 上什麼內容表現好？以我身為創作者的角度，我完全看到橫式影片</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1375s" target="_blank" rel="noopener noreferrer">22:55</a> 我就是看到它們的表現比直式影片好太多了。這是大家該跟進的趨勢嗎？多發橫式影片？我們在平台上看到更多影片，而我認為你會越來越明顯看到，我們在動態消息上做的重大轉變是：過去 LinkedIn 非常以人脈網路為中心。所以你在動態消息上看到的，是與你直接建立聯繫的人發的內容，可能是他們的工作異動，或是他們參加某個活動、「這是我去的研討會」，但動態消息已越來越轉向以主題和興趣為基礎。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1406s" target="_blank" rel="noopener noreferrer">23:26</a> 因此你在動態消息上會看到更多圍繞著你關心的主題的內容。我們會在這方向上更加碼，因為我們認為世界變化太快了。</p>
+<h2 id="sec-9">章節 9：現在什麼內容表現好（23:31）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1415s" target="_blank" rel="noopener noreferrer">23:35</a> 我覺得我每天醒來都會想問：「關於這五個真正影響我工作的主題，最新的想法是什麼？」因此，在這些領域具有公信力的人，會獲得越來越多的曝光。但我們發現，效果最好的內容，是那種混合了洞見 與個人特色的內容：你有能增加價值的話要說，同時也帶入一點你自己。對，對我來說重點還是在於觀點。我創作內容 12 年了，有時我有非常強烈的觀點，但我知道它會讓觀眾兩極化，所以寧可完全不發。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1449s" target="_blank" rel="noopener noreferrer">24:09</a> 但我認為這就是現在的成長方式，因為光是提一些東西……我以前會做很多清單式文章，像是前 10 大職缺等等。我很清楚現在 AI 能生成那些，它生成不了的是你基於親身經歷對某件事的觀點，只是有時候，你知道，你就是覺得不自在。嗯，我 確實認為，我覺得你抓到重點了。你認為最好的內容，是不是會引發一些人說「我同意」，同時也有一些人說「我不同意」？我不同意。退追蹤。［笑聲］</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1480s" target="_blank" rel="noopener noreferrer">24:40</a> 這種事確實會發生，但那代表你觸動到他們了，對吧？這就像藝術一樣，對吧？你知道，藝術會對人產生影響，你希望他們有所感受，如果每個人的感受都一樣，那你真的為這場對話增添了什麼嗎？所以我認為有觀點……「觀點」這個詞很好，像是你想公開表達的觀點或看法，我認為這真的很好。但世界上有這麼多變化，我認為有很大的空間讓人們彼此幫忙理解這一切。有沒有哪種特定類型的內容是大家該加碼投入的？是影片嗎？還是附照片的文字貼文？</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1511s" target="_blank" rel="noopener noreferrer">25:11</a> 這些全都在成長。我認為最好的內容，要嘛是幫忙理解世界上剛發生的事，要嘛是「讓我給你看我打造的東西」。或者「讓我用視覺方式給你看我是怎麼工作的」。有個人，我想他叫 Allan Peters。他經營一家設計公司，有個影片系列，內容是「這些是世上各種標誌，我對怎麼升級它們有自己的看法」。他拿你認識的品牌標誌，從頭重新打造，而你可以看著他工作。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1541s" target="_blank" rel="noopener noreferrer">25:41</a> 而身為一個稍微懂一點設計的人，我和設計師密切共事，也有很棒的同事一起工作，但我從來不是設計師，看到有人以那種水準施展自己的手藝，我覺得超有趣，視覺上也很有啟發。［噴鼻息聲］你也會看到人們在寫程式、打造東西或製造業上這麼做，所以我認為，拍下你做某個專案的工作過程，再剪成精華片段，這個點子非常酷。相較於市場上職位正在流失的工作，你有看到哪些工作現在需求更高嗎？</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1573s" target="_blank" rel="noopener noreferrer">26:13</a> 有，我是說，新聞上到處都是大規模的 AI 基礎建設擴張，對吧？還有朝 AI 發展的趨勢，我們辨識出大約 200 萬個因此創造的工作機會，可分為幾類。第一類是營建與資料中心，成長非常大。第二類是資料標註，人們基本上是承接非常具體、與評測（eval）相關的任務，設法確保模型理解好的答案長什麼樣子。範圍從法律、金融、物理到醫學都有，具備專業知識的人受邀為不同答案的品質評分，藉此改進模型。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1610s" target="_blank" rel="noopener noreferrer">26:50</a> 所以營建與資料中心，還有資料標註，都是你會看到工作機會成長的大領域。</p>
+<h2 id="sec-10">章節 10：AI 帶來 200 萬個新工作（26:52）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1615s" target="_blank" rel="noopener noreferrer">26:55</a> 接著你也會看到一批新職務冒出來，與如何有效運用 AI 或防護 AI 有關。AI 安全就是個好例子。你會看到前進部署工程師（forward deployed engineer）。你會看到 AI 工程師。你會看到數學與演算法最佳化相關領域的成長。所以有許多工作的成長速度遠快於整體經濟，而且特別與 AI 成長有關。［訂閱宣傳開始］在我們繼續之前，可以請你幫個小忙嗎？如果你很喜歡這場對談，我會非常感謝你的訂閱。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1646s" target="_blank" rel="noopener noreferrer">27:26</a> 這是支持我和 Silicon Valley Girl 幕後團隊的免費方式，對我們意義重大。［宣傳結束］ 謝謝。對於在 LinkedIn 上經營小型企業的人，他們爭取客戶的策略應該是什麼？是用公司專頁發文，還是以個人名義發文？你看到哪些人靠小型企業在 LinkedIn 上真正起飛？他們做了什麼？很好，這是個很棒的問題。好，我以前對這個問題的答案已經改變了。好嗎？首先要知道的是，公司剛起步時，你身為創辦人的品牌比公司標誌更有力。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1678s" target="_blank" rel="noopener noreferrer">27:58</a> 一般來說，人們對人的信任勝過對公司名稱的信任。所以我會先建立你自己的內容策略、你自己的思想領導力和你自己的追蹤者。</p>
+<h2 id="sec-11">章節 11：小型企業的經營策略（28:05）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1688s" target="_blank" rel="noopener noreferrer">28:08</a> 但公司也需要有能見度。所以身為創辦人，和你的高階主管團隊一起建立內容策略；建立 Premium 公司專頁，然後兩邊可以發協作貼文。所以我通常建議由創辦人發文、公司協作，這樣能獲得最廣的觸及。對，這樣簡單多了，因為我想到那些試著摸索這一切的獨自創業者。我想到各種不同的專業人士，對吧？如果你原本只服務一位客戶，現在有了 AI，因為把部分流程自動化了，可以服務多位客戶，這基本上就讓你成了創業者。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1718s" target="_blank" rel="noopener noreferrer">28:38</a> 這不像你從零開始創辦一家公司。你只是在運用你的技能。這就像是 AI 驅動的服務公司，對吧？你看到 LinkedIn 上正在興起哪些小型企業？其實我剛剛才在看這份資料。有很多類別。其中有兩類特別明顯：你會看到越來越多科技公司成立，把 AI 應用到新的問題領域。看到這點很棒。另一類是 B2B 服務公司，擁有某種手藝或精通某項技能的人，運用 AI 把它提供給一批客戶。</p>
+<h2 id="sec-12">章節 12：AI 一人公司與利基創作者（29:09）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1752s" target="_blank" rel="noopener noreferrer">29:12</a> 他們要嘛是打造產品來提供，要嘛只是把經營新創的許多後勤作業自動化，好專注在客戶身上。所以我們看到這兩類都在成長。太好了。對，我想看自己的招聘也是，我們開始和多很多的接案公司合作，因為我知道有個人以前在某家很棒的公司工作，我絕對請不起他們，但因為他們開了自己的接案公司，我就能和那家公司合作。我認為這是未來很多事情的做法，尤其是小型企業，對吧？</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1783s" target="_blank" rel="noopener noreferrer">29:43</a> 你不一定特別想雇一名全職員工，但你希望自己的環境裡有這樣的人才。所以這就是接案公司對接案公司、一人創業者對一人創業者。我真的很喜歡這個趨勢。身為創業者，我真的很享受。是啊，身為創業者，你只靠自己或一個非常小的團隊，就能做到比過去多得多的事情。而且我認為內容創作作為一個產業的趨勢，真的在起飛。喔，沒錯。我覺得這很棒，因為它是媒體的一種形式，對吧？</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1816s" target="_blank" rel="noopener noreferrer">30:16</a> 這些人建立了真正的專業、真正的觀點和真正的追蹤者。如果說現在有什麼東西顯得格外珍貴，那就是信任。我們看到的是，非常聰明的品牌正在尋找那些在他們所重視的採購族群中建立了信任的內容創作者。所以你不需要有好幾百萬的追蹤者。雖然對某些內容創作者來說那很不錯。你可以在資安或製藥研發領域擁有 10,000 或 5,000 名追蹤者。而這可能正是某個特定品牌推出新產品時所需要的。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1850s" target="_blank" rel="noopener noreferrer">30:50</a> 你認為整體內容創作會怎麼發展？因為現在每個人都想發文，又有 AI 幫你一天發文，可能三、四次。所以我們都在爭奪有限的注意力。我知道注意力正在增加。LinkedIn 的內容消費量是不是增加了 15%？內容增加了 15%。增加 15%。但還能衝到多高？我認為還能高很多。我認為我們真正在思考的是，如何讓內容與工作的媒合市場變得更強。而在某些情況下，這跟自動化或貼文數量無關。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1884s" target="_blank" rel="noopener noreferrer">31:24</a> 你知道，我們讓使用者能在動態消息中標示「這看起來像 AI slop（粗製濫造的 AI 內容）」。然後我們訓練演算法，讓它更擅長預測這類內容。這就是那種會隨時間越來越準確的東西，而且是很有幫助的訊號。當然，我們不會只看任何單一一筆「這看起來像 AI slop」的標示，但它能幫助我們進步。隨著 AI 變得越來越精密，我們的演算法也會變得更精密。但說到底，最終目標就是要有優質的內容。而且我覺得我們真的必須小心區分，AI 在哪些地方提升了這個市場，又在哪些地方其實讓市場變得更吵雜。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1921s" target="_blank" rel="noopener noreferrer">32:01</a> 對 LinkedIn 的新創作者來說，機會之窗有多窄？它會有結束的時候嗎？因為身為做了 12 年的創作者，我一直在想，對吧？12 年前，我不是發什麼都行，但像是「來評測 Mountain View 的農夫市集」，就會有成效。現在我就不確定那種類型的內容行不行得通了，對吧？你必須真的有自己的觀點，而且要談論對很多人來說重要的事。你認為對新創作者來說，要突破重圍會變得更難嗎？</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1952s" target="_blank" rel="noopener noreferrer">32:32</a> 我覺得這有點像是在問「新創公司的市場會不會有枯竭的一天？」我認為永遠都有新的問題需要解決，也永遠都有新的領域。嗯，對。我覺得競爭會變得更激烈。我認為這大概是對的。但通常成為成功創作者的道路，並不是去說別人都在說的話。而是：「等一下，我有一個不同的視角，我有一個不同的聲音。」我看到了一個還沒被討論的話題。我認為永遠都有人們在乎的新話題和新聲音。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=1983s" target="_blank" rel="noopener noreferrer">33:03</a> 好，接下來談更多對未來的看法。你認為 2027 年的工作會是什麼樣子？我甚至不問 5 年後，因為 2 年前我無法想像，我整個工作空間會只剩一個或兩個應用程式，只在它們之間切換。你認為接下來會發生什麼事？這個嘛，我是說，我認為你可以問 1 月、2 月、3 月會發生什麼事。像是每個月感覺都會不一樣。但我確實認為有一種思考方式：每個人的工作中都會有一部分，讓精通自己的手藝變得更有價值。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2015s" target="_blank" rel="noopener noreferrer">33:35</a> 同時每個人的工作中也都會有一部分，是 AI 能做得比你更好的。因為那是流程、是自動化，而你可以專注在手藝上。我認為想搶先一步的公司，關鍵是真正分清其中差別，</p>
+<h2 id="sec-13">章節 13：2027 年的工作樣貌（33:48）</h2>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2030s" target="_blank" rel="noopener noreferrer">33:50</a> 以及如何真正幫助團隊充分運用 AI，同時也提升他們帶進工作的手藝。我們大概一直處在這樣的階段：看一般的團隊，會有超級全心投入 AI 的人，他們真的把它用到極致。有一些人偶爾使用，還有一些人對這個趨勢有點擔心。我認為你會看到大多數人大幅靠近這樣的狀態：AI 完全融入日常，用來執行核心工作流程。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2062s" target="_blank" rel="noopener noreferrer">34:22</a> 如果你對此感到不自在，我認為會非常辛苦。你覺得我們會工作得更少還是更多？［笑聲］ 我覺得人們會找到方法讓自己的時間更有生產力。是啊，人們會找到方法讓自己的時間更有生產力。但也許他們可以做工作中自己喜歡的那部分。這是我的希望。你知道，如果你問招募人員，若能把 70% 的時間花在和求職者交談而不是處理文書，他們會非常開心。對，很有趣，我們之前談到 AI 會幫我們提升生產力。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2094s" target="_blank" rel="noopener noreferrer">34:54</a> 沒錯，它幫我們提升生產力，然後我們就訂出更有野心的目標。所以我們一直工作得更多。如果你今天 26 歲，你會怎麼從零開始？如果我 26 歲 或不管人們什麼時候起步。有時候人們會在 36 歲從零開始。對。很有趣。你一問這個問題，我很快就回到：我會對大學時期的自己說什麼？我大學唸數學，我會說：在數學上加倍投入。［笑聲］真的很驚人，實在是</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2125s" target="_blank" rel="noopener noreferrer">35:25</a> 現在 AI 不是正在解掉所有數學題嗎？對。我認為理解演算法和數學如何運作，在如今的科技打造方式上，絕對是差異化優勢。比如看一些最積極前瞻的公司，他們正在大量招人，你知道，我們有 OpenAI、Claude、Navier-Stokes 和 Copilot。像是這些產品都在攻克非常、非常難的數學問題，他們正在大量聘用世界頂尖的數學家。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2157s" target="_blank" rel="noopener noreferrer">35:57</a> 所以我認為數學這門學科，我不會去看頭條新聞。我會看誰正在被聘用。那些人絕對正在被聘用。對。我正好有個朋友是數學家。她一直夢想解決某個問題，而它剛被 AI 解掉了，她就說：我甚至不知道，我需要一個遠大的夢想，但現在感覺在數學界，很多很大的夢想正在被各家實驗室解決掉。對。不過也許她的專精還有某種應用，是她還沒想到的。對，沒錯。真的，一直、一直在演變。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2188s" target="_blank" rel="noopener noreferrer">36:28</a> 好。我的最後一個問題是，在這一切之中，LinkedIn 的未來會是什麼樣子？對。我是說，有意思的是，我在 LinkedIn 18 年了，我覺得我在這裡的時光有一點很美好，就是我們專注的問題一直相當一致。你知道，我們該如何幫助人們找到經濟機會？我們該如何幫助他們理解不斷變化的職場世界？我認為那些問題是不會改變的。那些問題在世界上還沒被解決，我覺得我們還有很多可以做的空間。我確實認為動態消息可以好非常多，你的個人檔案可以更充分反映你擅長什麼、更可驗證，讓你能信任所看到的內容。</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2224s" target="_blank" rel="noopener noreferrer">37:04</a> 我認為那會變成越來越困難的問題。我認為找工作和找人聘用可以更有效率，而且這個媒合市場能在代理式（agentic）世界中運作得比今天好非常多。所以我認為 LinkedIn 是一家使命和願景不變、問題領域也一樣的公司，而我們可以應用最新技術，讓產品的這些部分更強大。太棒了。非常謝謝你，Dan。這真的很有啟發性。非常感謝。謝謝。如果 AI 讓打造東西變得更容易，你要如何決定什麼才是真正值得打造的？</p>
+<p><a href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=2256s" target="_blank" rel="noopener noreferrer">37:36</a> 順帶一提，去看看我和 Brian Chesky 的對談，這是我在這個頻道上最喜歡的對談之一。我們聊他如何發想點子，以及如何思考人們需要什麼。點擊這裡觀看。</p>
+</article></main>
+<footer>
+<p>本頁為非官方繁體中文翻譯，由 AI 模型翻譯與審校，未經人工校稿；原節目版權屬原作者，僅供閱讀與研究。若有出入，以原片為準。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button><img src="" alt=""></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>
